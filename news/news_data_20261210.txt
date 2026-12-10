@@ -1,0 +1,141 @@
+=== 新闻抓取报告 ===
+抓取时间: 2026-12-10 13:11:04
+==============================
+
+来源: 中国数字时代
+链接: https://chinadigitaltimes.net/chinese/feed
+--------------------
+标题: 极昼工作室｜34岁被大厂裁员后，我干了30份日结工
+时间: Thu, 10 Dec 2026 10:00:46 +0000
+链接: https://chinadigitaltimes.net/chinese/734837.html
+
+标题: 真实故事计划｜地铁杀人案背后的留日语校生和他们的家庭
+时间: Thu, 10 Dec 2026 06:00:09 +0000
+链接: https://chinadigitaltimes.net/chinese/734835.html
+
+标题: 虎妞说｜猪无所依：辛辛苦苦28年，一场羁押拖垮家业，欠下3000万债务
+时间: Thu, 10 Dec 2026 04:41:55 +0000
+链接: https://chinadigitaltimes.net/chinese/734832.html
+
+标题: 后代聊斋｜一个“冢中枯骨”的春秋大梦
+时间: Wed, 09 Dec 2026 11:37:24 +0000
+链接: https://chinadigitaltimes.net/chinese/734827.html
+
+标题: 亮见｜华人厨师梁杰财死后，谷爱凌被骂上了热搜
+时间: Wed, 09 Dec 2026 11:35:52 +0000
+链接: https://chinadigitaltimes.net/chinese/734823.html
+
+标题: 【CDT关注】工劳小报｜江湖再会，工劳小报即日起停止更新
+时间: Wed, 09 Dec 2026 11:22:27 +0000
+链接: https://chinadigitaltimes.net/chinese/734810.html
+
+标题: 本君亲自遥遥领先｜勃列日涅夫精心包装的“苏联梦”，人民半个字都不信
+时间: Wed, 09 Dec 2026 10:01:31 +0000
+链接: https://chinadigitaltimes.net/chinese/734830.html
+
+来源: 端傳媒 Initium Media
+链接: https://theinitium.com/zh-hans/rss/
+--------------------
+标题: 辉达出口管制风暴冲击AI供应链：台积电为何仍难取代？｜Whatsnew
+时间: Thu, 10 Dec 2026 07:00:00 GMT
+链接: https://theinitium.com/20261210-whatsnew-taiwan-nvidia-scandal-tsmc-impact-zh-hans/
+
+标题: 宁德吉坑隧道火灾致26死：鲍鱼分拣女工未能下车的返乡路｜Whatsnew
+时间: Thu, 10 Dec 2026 02:15:50 GMT
+链接: https://theinitium.com/20261210-whatsnew-china-ningde-tunnel-fire-zh-hans/
+
+标题: 断网八小时“手搓论文”：AI 冲击下，全球校园掀起重回纸笔的复古浪潮
+时间: Wed, 09 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261210-international-schools-combat-ai-with-paper-and-pen-zh-hans/
+
+标题: 洋流的下一个胜利，不能只有飘带与欢呼
+时间: Wed, 09 Dec 2026 22:59:00 GMT
+链接: https://theinitium.com/20261210-opinion-taiwan-puma-shen-campaign-zh-hans/
+
+标题: 【华尔街日报】用户大举转向低价中国模型，OpenAI 与 Anthropic 面临威胁
+时间: Wed, 09 Dec 2026 22:58:00 GMT
+链接: https://theinitium.com/20261210-wsj-chinese-open-weight-ai-models-challenge-openai-anthropic-zh-hans/
+
+标题: 宏福苑大火一周年：失去家园之后，何处是家？｜端闻 Podcast
+时间: Wed, 09 Dec 2026 12:30:00 GMT
+链接: https://theinitium.com/20261209-initium-audio-hongkong-wang-fuk-court-fire-1year-residents-voices-zh-hans/
+
+标题: 《倒数日志》用 21 天，留下属于你的 2026年
+时间: Wed, 09 Dec 2026 04:58:36 GMT
+链接: https://theinitium.com/2026-merry-christmas-gift-zh-hans/
+
+标题: 倒数日志
+时间: Wed, 09 Dec 2026 04:58:12 GMT
+链接: https://theinitium.com/2026-december-countdown-zh-hans/
+
+标题: 11月法庭：黄之锋被判监禁10年；吹哨者郑㬢琳被控“起底罪”
+时间: Wed, 09 Dec 2026 04:54:00 GMT
+链接: https://theinitium.com/20261209-whatsnew-hongkong-november-trial-summary-zh-hans/
+
+标题: 中国《刑事诉讼法》修订涉“指定居所监视居住”，哪些争议仍未解决？
+时间: Tue, 08 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261209-mainland-residential-surveillance-at-a-designated-location-zh-hans/
+
+标题: 数说科技：Anthropic 的末日警告是否沦为“狼来了”？
+时间: Tue, 08 Dec 2026 22:58:00 GMT
+链接: https://theinitium.com/20261209-tech-in-numbers-anthropic-ai-safety-crying-wolf-zh-hans/
+
+标题: “谁能在警察面前保护我们”——法国警察为何对高中生下重手？
+时间: Mon, 07 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261208-international-france-police-violence-high-school-protests-zh-hans/
+
+标题: 错怪塔利班？从“塔利班抹去女性姓名”的不准确报道说起
+时间: Mon, 07 Dec 2026 22:59:00 GMT
+链接: https://theinitium.com/20261208-international-women-name-under-taliban-zh-hans/
+
+标题: 【华尔街日报】英伟达丑闻令对华鹰派更有底气，特朗普对华休战面临考验
+时间: Mon, 07 Dec 2026 22:58:00 GMT
+链接: https://theinitium.com/20261208-wsj-the-nvidia-scandal-is-emboldening-china-hawks-and-testing-trumps-truce-zh-hans/
+
+标题: 补看周末：东京与纽约的华人身影
+时间: Mon, 07 Dec 2026 11:00:00 GMT
+链接: https://theinitium.com/202061207-weekly-zh-hans/
+
+来源: 少数派
+链接: https://sspai.com/feed
+--------------------
+标题: 一日一技｜借 ESP8266 实现 NAS 远程开机
+时间: Thu, 10 Dec 2026 14:10:09 +0800
+链接: https://sspai.com/post/117393
+
+标题: 冬天也不用裹成球，这是你需要了解的冬季穿衣指南
+时间: Thu, 10 Dec 2026 11:32:51 +0800
+链接: https://sspai.com/post/93614
+
+标题: 派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等
+时间: Thu, 10 Dec 2026 08:15:46 +0800
+链接: https://sspai.com/post/120288
+
+标题: 大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法
+时间: Wed, 09 Dec 2026 17:30:00 +0800
+链接: https://sspai.com/post/120244
+
+标题: 当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事
+时间: Wed, 09 Dec 2026 15:00:00 +0800
+链接: https://sspai.com/post/120224
+
+标题: 城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋
+时间: Wed, 09 Dec 2026 10:41:01 +0800
+链接: https://sspai.com/post/120073
+
+标题: 派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等
+时间: Wed, 09 Dec 2026 08:30:59 +0800
+链接: https://sspai.com/post/120249
+
+标题: 社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票
+时间: Tue, 08 Dec 2026 17:00:00 +0800
+链接: https://sspai.com/post/120201
+
+标题: 我的 2026 年度好物
+时间: Tue, 08 Dec 2026 15:21:28 +0800
+链接: https://sspai.com/post/120162
+
+标题: 论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南
+时间: Tue, 08 Dec 2026 11:09:47 +0800
+链接: https://sspai.com/post/120065
+
