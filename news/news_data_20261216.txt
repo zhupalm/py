@@ -1,0 +1,141 @@
+=== 新闻抓取报告 ===
+抓取时间: 2026-12-16 11:06:05
+==============================
+
+来源: 中国数字时代
+链接: https://chinadigitaltimes.net/chinese/feed
+--------------------
+标题: 【年终专题】“敢说话的人正在或者已经被抓，涉嫌非法说话”…..2026年度404文章
+时间: Wed, 16 Dec 2026 08:29:02 +0000
+链接: https://chinadigitaltimes.net/chinese/735016.html
+
+标题: 史有八九｜十年过去，病死猪的剧本为何如此相似？
+时间: Tue, 15 Dec 2026 10:42:31 +0000
+链接: https://chinadigitaltimes.net/chinese/735033.html
+
+标题: 正面连接｜致命站台
+时间: Tue, 15 Dec 2026 10:27:59 +0000
+链接: https://chinadigitaltimes.net/chinese/735024.html
+
+标题: 输得慢点就好｜卖淫母亲与悲惨世界
+时间: Tue, 15 Dec 2026 09:43:15 +0000
+链接: https://chinadigitaltimes.net/chinese/735014.html
+
+标题: 【404文库】南方周末｜百元命案：嫖客、母亲、高学历女儿们
+时间: Tue, 15 Dec 2026 09:33:51 +0000
+链接: https://chinadigitaltimes.net/chinese/735011.html
+
+标题: 【404文库】南方周末｜5.8级地震与62人死亡：大雪、土坯房与沉睡的村庄
+时间: Tue, 15 Dec 2026 09:08:59 +0000
+链接: https://chinadigitaltimes.net/chinese/735008.html
+
+标题: 【年终专题】“负重前行的人躺平了，岁月静好的人慌了”……2026年度每日一语
+时间: Tue, 15 Dec 2026 07:20:53 +0000
+链接: https://chinadigitaltimes.net/chinese/735004.html
+
+来源: 端傳媒 Initium Media
+链接: https://theinitium.com/zh-hans/rss/
+--------------------
+标题: 在韩中国留学生深伪案二审维持原判：影像未传播，侵害就较轻？｜Whatsnew
+时间: Wed, 16 Dec 2026 07:00:00 GMT
+链接: https://theinitium.com/20261216-whatsnew-chinese-student-deepfake-colleague-south-korea-trial-2/
+
+标题: 黎曼猜想证明后，数学的未来走向何方？
+时间: Tue, 15 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261216-international-math-after-proof-of-the-riemann-hypothesis-zh-hans/
+
+标题: 赤道上的“蝴蝶”：一场破纪录厄尔尼诺将如何改写我们未来一年的生活
+时间: Tue, 15 Dec 2026 22:59:00 GMT
+链接: https://theinitium.com/20261216-international-how-will-super-el-nino-define-2027-zh-hans/
+
+标题: 数说科技：“AI 查税”时代，谁更容易被查税？
+时间: Tue, 15 Dec 2026 22:58:00 GMT
+链接: https://theinitium.com/20261216-tech-in-numbers-ai-tax-audits-zh-hans/
+
+标题: 一放就卷，一管就死：中国AI微短剧新规背后的文化治理矛盾
+时间: Mon, 14 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261215-mainland-cultural-governance-contradictions-behind-chinas-new-rules-on-ai-generated-micro-dramas-zh-hans/
+
+标题: “让美国再度健康”却让美国深陷麻疹疫情：wellness和健康，差别在哪里？
+时间: Mon, 14 Dec 2026 22:59:00 GMT
+链接: https://theinitium.com/20261215-international-how-maha-plunged-the-us-into-a-measles-crisis-zh-hans/
+
+标题: 【华尔街日报】习近平清洗上海市委书记陈吉宁的背后：AI政策分歧
+时间: Mon, 14 Dec 2026 22:58:00 GMT
+链接: https://theinitium.com/20261215-wsj-behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-zh-hans/
+
+标题: 梁杰财之死：万人游行与少年司法争议｜端闻 Podcast
+时间: Mon, 14 Dec 2026 12:30:00 GMT
+链接: https://theinitium.com/20261214-initium-audio-international-jacky-liang-death-zh-hans/
+
+标题: 补看周末：梁杰财家属赴美
+时间: Mon, 14 Dec 2026 12:15:09 GMT
+链接: https://theinitium.com/20261214-weekly-zh-hans/
+
+标题: 云林花莲两地验票：结果未变、张峻将提选举无效之诉｜Whatsnew
+时间: Mon, 14 Dec 2026 10:01:12 GMT
+链接: https://theinitium.com/20261214-whatsnew-taiwan-election-yunlin-hualien-recount-result-zh-hans/
+
+标题: 老派资本主义的终结？巴菲特和被他留在身后的世界
+时间: Sun, 13 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261214-international-warren-buffett-and-the-world-he-left-behind-zh-hans/
+
+标题: 从天安门礼炮到深圳暗流：中朝重返国事访问背后
+时间: Sun, 13 Dec 2026 22:59:00 GMT
+链接: https://theinitium.com/20261214-international-china-north-korea-visit-zh-hans/
+
+标题: 从后室到梦核，“阈限空间”究竟是什么？
+时间: Sat, 12 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261207-international-liminal-space-from-backrooms-to-dreamcore-zh-hans/
+
+标题: ［黑盒观测报告 #03］走出同温层，然后呢？
+时间: Sat, 12 Dec 2026 14:00:00 GMT
+链接: https://theinitium.com/the-fragment-exchange-third-note-zh-hans/
+
+标题: 怀抱希望，尚未到达：访香港纪录片《快要到达家了》导演姜雯洁
+时间: Fri, 11 Dec 2026 23:00:00 GMT
+链接: https://theinitium.com/20261212-hongkong-writers-documentary-almost-home-culture-zh-hans/
+
+来源: 少数派
+链接: https://sspai.com/feed
+--------------------
+标题: 有关后量子加密，你值得了解的这些事
+时间: Wed, 16 Dec 2026 15:23:01 +0800
+链接: https://sspai.com/prime/story/post-quantum-migration-under-the-hood
+
+标题: 在寒冷的冬天，来一碗热乎乎的汤面吧
+时间: Wed, 16 Dec 2026 14:47:30 +0800
+链接: https://sspai.com/post/94969
+
+标题: 用好 AI 的第一步：折腾提示词之前，先搞懂数据安全
+时间: Wed, 16 Dec 2026 11:08:23 +0800
+链接: https://sspai.com/post/118379
+
+标题: 派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等
+时间: Wed, 16 Dec 2026 09:30:35 +0800
+链接: https://sspai.com/post/120800
+
+标题: 社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物
+时间: Tue, 15 Dec 2026 17:03:00 +0800
+链接: https://sspai.com/post/120727
+
+标题: 具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性
+时间: Tue, 15 Dec 2026 15:37:45 +0800
+链接: https://sspai.com/post/120587
+
+标题: 这个跨年夜，来贵阳和科技一起过节
+时间: Tue, 15 Dec 2026 11:57:18 +0800
+链接: https://sspai.com/post/120730
+
+标题: 国行 Apple 智能正式发布：这些功能已经准备好
+时间: Tue, 15 Dec 2026 10:45:02 +0800
+链接: https://sspai.com/post/118404
+
+标题: 派早报：vivo 发布 vivo S70 系列新机等
+时间: Tue, 15 Dec 2026 08:20:30 +0800
+链接: https://sspai.com/post/120722
+
+标题: 派评 | 近期值得关注的 App
+时间: Mon, 14 Dec 2026 17:40:50 +0800
+链接: https://sspai.com/post/120675
+
